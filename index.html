@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>🧠 Simple Quiz</h1>
+    <div id="quiz">
+      <div id="question">Question text</div>
+      <ul>
+        <li><button class="answer-btn" onclick="checkAnswer(0)"></button></li>
+        <li><button class="answer-btn" onclick="checkAnswer(1)"></button></li>
+        <li><button class="answer-btn" onclick="checkAnswer(2)"></button></li>
+        <li><button class="answer-btn" onclick="checkAnswer(3)"></button></li>
+      </ul>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </div>
+    <div id="result" class="hidden">
+      <h2>Your Score: <span id="score"></span></h2>
+      <button onclick="restartQuiz()">Restart Quiz</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
